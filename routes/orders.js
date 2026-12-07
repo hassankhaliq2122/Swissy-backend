@@ -1,14 +1,14 @@
-// const express = require('express');
-// const path = require('path');
-// const fs = require('fs');
-// const multer = require('multer');
-// const Order = require('../models/Order');
-// const Invoice = require('../models/Invoice');
-// const Notification = require('../models/Notification');
-// const User = require('../models/User');
-// const { protect } = require('../middleware/auth');
-// const { sendOrderAssignmentEmail, sendBulkOrderAssignmentEmail, sendCustomerOrderConfirmation, sendAdminNewOrderEmail, sendCustomerStatusUpdateEmail, sendTrackingNumberEmail } = require('../utils/emailService');
-// const router = express.Router();
+const express = require('express');
+const path = require('path');
+const fs = require('fs');
+const multer = require('multer');
+const Order = require('../models/Order');
+const Invoice = require('../models/Invoice');
+const Notification = require('../models/Notification');
+const User = require('../models/User');
+const { protect } = require('../middleware/auth');
+const { sendOrderAssignmentEmail, sendBulkOrderAssignmentEmail, sendCustomerOrderConfirmation, sendAdminNewOrderEmail, sendCustomerStatusUpdateEmail, sendTrackingNumberEmail } = require('../utils/emailService');
+const router = express.Router();
 
 /* ================================
    MULTER CONFIGURATION
