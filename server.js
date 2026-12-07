@@ -35,18 +35,18 @@ app.use(helmet());
 // ============================
 // 🌐 CORS Configuration
 // ============================
-const allowedOrigins = [
-  process.env.FRONTEND_URL,
-  process.env.CUSTOMER_URL,
-  "https://admin.swissembropatches.org",
-  "https://swissembropatches.org",
-  "http://localhost:3000",
-  "http://localhost:5173",
-  "http://localhost:5174",
-  "http://127.0.0.1:3000",
-  "http://127.0.0.1:5173",
-  "http://127.0.0.1:5174"
-].filter(Boolean);
+// const allowedOrigins = [
+//   process.env.FRONTEND_URL,
+//   process.env.CUSTOMER_URL,
+//   "https://admin.swissembropatches.org",
+//   "https://swissembropatches.org",
+//   "http://localhost:3000",
+//   "http://localhost:5173",
+//   "http://localhost:5174",
+//   "http://127.0.0.1:3000",
+//   "http://127.0.0.1:5173",
+//   "http://127.0.0.1:5174"
+// ].filter(Boolean);
 
 console.log("🛠️ Allowed Origins:", allowedOrigins);
 
